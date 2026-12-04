@@ -1,0 +1,31 @@
+{
+  "swell": {
+    "size": 192,
+    "frames": 144,
+    "period": 18,
+    "tile": 0.7128,
+    "slopeRange": 1.164788,
+    "heightRange": 0.0115392
+  },
+  "chop": {
+    "size": 128,
+    "frames": 96,
+    "period": 11,
+    "tile": 0.13365,
+    "slopeRange": 0.365869,
+    "heightRange": 0.0013264
+  },
+  "ripple": {
+    "size": 96,
+    "frames": 80,
+    "period": 6,
+    "tile": 0.0363,
+    "slopeRange": 0.203122,
+    "heightRange": 0.0001363
+  },
+  "foamSize": 256,
+  "mesh": {
+    "vertices": 11745,
+    "indices": 68667
+  }
+}

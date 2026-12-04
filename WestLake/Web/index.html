@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#172d30">
+  <title data-text="viewerTitle">西湖景区 · 网页渲染</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./viewer.css">
+</head>
+<body>
+  <main>
+    <canvas id="view" aria-label="可旋转的西湖景区三维模型" data-label="modelCanvas"></canvas>
+    <header>
+      <h1 data-text="location">西湖景区</h1>
+      <div class="header-actions"><button id="language-switch" type="button" lang="en">English</button></div>
+    </header>
+    <footer>
+      <div class="status"><strong id="progress" role="status" data-text="building">正在生成沙盘…</strong>
+        <span id="hint" data-text="orbitHint">拖动旋转 · 双指或滚轮缩放</span></div>
+      <div class="actions"><button id="reset" data-text="reset">复位视角</button><button id="enter" data-text="enterVR" disabled>进入 VR</button></div>
+    </footer>
+    <div id="notice" role="alert" hidden></div>
+    <a id="open-mr" href="local-testapp-westlake://immersive/mr" data-text="openMR" data-language-link hidden>打开西湖 MR</a>
+  </main>
+  <script type="module" src="./viewer.js"></script>
+</body>
+</html>

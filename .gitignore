@@ -1,0 +1,35 @@
+# macOS and Xcode local state
+.DS_Store
+._*
+.swiftpm/
+xcuserdata/
+*.xcuserstate
+DerivedData/
+.build/
+build/
+Build/
+Packages/
+*.xcarchive/
+*.app/
+*.ipa
+*.dSYM/
+*.xcresult/
+
+# Tool caches and local credentials
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.npm/
+.env
+.env.*
+.netrc
+*.p12
+*.mobileprovision
+
+# Local previews, source photographs, and generated authoring intermediates
+/预览/
+/Tools/SourceAssets/model/
+/WestLake/三潭映月.jpg
+/WestLake/360Images/LingYinShi.jpg
+/WestLake.usdz

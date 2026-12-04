@@ -1,0 +1,329 @@
+{
+  "sites": [
+    {
+      "id": "lingyin",
+      "name": "灵隐寺",
+      "nameEn": "Lingyin Temple",
+      "photos": [
+        {
+          "file": "panoramas/lingyin-01.jpg",
+          "title": "灵隐寺全景",
+          "titleEn": "Lingyin Temple Panorama",
+          "heading": 0.5
+        }
+      ]
+    },
+    {
+      "id": "fish-garden",
+      "name": "花港观鱼",
+      "nameEn": "Viewing Fish at Flower Harbor",
+      "photos": [
+        {
+          "file": "panoramas/fish-garden-01.jpg",
+          "title": "花港观鱼 1",
+          "titleEn": "Viewing Fish at Flower Harbor 1",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/fish-garden-02.jpg",
+          "title": "花港观鱼 2",
+          "titleEn": "Viewing Fish at Flower Harbor 2",
+          "heading": 0.5
+        }
+      ]
+    },
+    {
+      "id": "lotus-garden",
+      "name": "曲院风荷",
+      "nameEn": "Lotus at Quyuan Garden",
+      "photos": [
+        {
+          "file": "panoramas/lotus-garden-01.jpg",
+          "title": "曲院风荷",
+          "titleEn": "Lotus at Quyuan Garden",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/lotus-garden-02.jpg",
+          "title": "西湖荷花",
+          "titleEn": "West Lake Lotuses",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/lotus-garden-03.jpg",
+          "title": "观景荷花",
+          "titleEn": "Lotus Viewing Area",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/lotus-garden-04.jpg",
+          "title": "孤山荷区",
+          "titleEn": "Gushan Lotus Beds",
+          "heading": 0.5
+        }
+      ]
+    },
+    {
+      "id": "nanping",
+      "name": "南屏晚钟",
+      "nameEn": "Evening Bell at Nanping Hill",
+      "photos": [
+        {
+          "file": "panoramas/nanping-01.jpg",
+          "title": "净慈寺山门",
+          "titleEn": "Jingci Temple Gate",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/nanping-02.jpg",
+          "title": "南屏晚钟碑亭",
+          "titleEn": "Nanping Evening Bell Stele Pavilion",
+          "heading": 0.5
+        }
+      ]
+    },
+    {
+      "id": "baochu",
+      "name": "保俶塔",
+      "nameEn": "Baochu Pagoda",
+      "photos": [
+        {
+          "file": "panoramas/baochu-01.jpg",
+          "title": "保俶塔 1",
+          "titleEn": "Baochu Pagoda 1",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/baochu-02.jpg",
+          "title": "保俶塔 2",
+          "titleEn": "Baochu Pagoda 2",
+          "heading": 0.5
+        }
+      ]
+    },
+    {
+      "id": "su-causeway",
+      "name": "苏堤",
+      "nameEn": "Su Causeway",
+      "photos": [
+        {
+          "file": "panoramas/su-causeway-01.jpg",
+          "title": "苏堤春晓碑亭",
+          "titleEn": "Spring Dawn at Su Causeway Stele Pavilion",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/su-causeway-02.jpg",
+          "title": "楼外楼",
+          "titleEn": "Louwailou Restaurant",
+          "heading": 0.5
+        }
+      ]
+    },
+    {
+      "id": "ruangongdun",
+      "name": "阮公墩",
+      "nameEn": "Ruangongdun Island",
+      "photos": []
+    },
+    {
+      "id": "gushan",
+      "name": "孤山",
+      "nameEn": "Gushan Island",
+      "photos": [
+        {
+          "file": "panoramas/lotus-garden-04.jpg",
+          "title": "孤山荷区",
+          "titleEn": "Gushan Lotus Beds",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/su-causeway-02.jpg",
+          "title": "楼外楼",
+          "titleEn": "Louwailou Restaurant",
+          "heading": 0.5
+        }
+      ]
+    },
+    {
+      "id": "bai-causeway",
+      "name": "白堤",
+      "nameEn": "Bai Causeway",
+      "photos": [
+        {
+          "file": "panoramas/bai-causeway-01.jpg",
+          "title": "平湖秋月栈桥",
+          "titleEn": "Autumn Moon over the Calm Lake Boardwalk",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/bai-causeway-02.jpg",
+          "title": "平湖秋月碑亭",
+          "titleEn": "Autumn Moon over the Calm Lake Stele Pavilion",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/bai-causeway-03.jpg",
+          "title": "平湖秋月茶楼",
+          "titleEn": "Autumn Moon over the Calm Lake Teahouse",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/bai-causeway-04.jpg",
+          "title": "月波亭",
+          "titleEn": "Yuebo Pavilion",
+          "heading": 0.5
+        }
+      ]
+    },
+    {
+      "id": "santan",
+      "name": "三潭印月",
+      "nameEn": "Three Pools Mirroring the Moon",
+      "photos": [
+        {
+          "file": "panoramas/santan-01.jpg",
+          "title": "三潭印月 1",
+          "titleEn": "Three Pools Mirroring the Moon 1",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/santan-02.jpg",
+          "title": "三潭印月 2",
+          "titleEn": "Three Pools Mirroring the Moon 2",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/santan-03.jpg",
+          "title": "三潭印月 3",
+          "titleEn": "Three Pools Mirroring the Moon 3",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/santan-04.jpg",
+          "title": "三潭印月 4",
+          "titleEn": "Three Pools Mirroring the Moon 4",
+          "heading": 0.365
+        }
+      ]
+    },
+    {
+      "id": "huxinting",
+      "name": "湖心亭",
+      "nameEn": "Mid-Lake Pavilion",
+      "photos": []
+    },
+    {
+      "id": "xiaoyingzhou",
+      "name": "小瀛洲",
+      "nameEn": "Xiaoyingzhou Island",
+      "photos": [
+        {
+          "file": "panoramas/santan-01.jpg",
+          "title": "三潭印月 1",
+          "titleEn": "Three Pools Mirroring the Moon 1",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/santan-02.jpg",
+          "title": "三潭印月 2",
+          "titleEn": "Three Pools Mirroring the Moon 2",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/santan-03.jpg",
+          "title": "三潭印月 3",
+          "titleEn": "Three Pools Mirroring the Moon 3",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/santan-04.jpg",
+          "title": "三潭印月 4",
+          "titleEn": "Three Pools Mirroring the Moon 4",
+          "heading": 0.365
+        }
+      ]
+    },
+    {
+      "id": "broken-bridge",
+      "name": "断桥",
+      "nameEn": "Broken Bridge",
+      "photos": [
+        {
+          "file": "panoramas/broken-bridge-01.jpg",
+          "title": "断桥残雪 1",
+          "titleEn": "Lingering Snow on Broken Bridge 1",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/broken-bridge-02.jpg",
+          "title": "断桥残雪 2",
+          "titleEn": "Lingering Snow on Broken Bridge 2",
+          "heading": 0.5
+        }
+      ]
+    },
+    {
+      "id": "leifeng",
+      "name": "雷峰塔",
+      "nameEn": "Leifeng Pagoda",
+      "photos": [
+        {
+          "file": "panoramas/leifeng-01.jpg",
+          "title": "雷峰夕照",
+          "titleEn": "Leifeng Pagoda at Sunset",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/leifeng-02.jpg",
+          "title": "雷峰塔东南门",
+          "titleEn": "Leifeng Pagoda Southeast Gate",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/leifeng-03.jpg",
+          "title": "雷峰塔南门",
+          "titleEn": "Leifeng Pagoda South Gate",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/leifeng-04.jpg",
+          "title": "雷峰塔 1",
+          "titleEn": "Leifeng Pagoda 1",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/leifeng-05.jpg",
+          "title": "雷峰塔 2",
+          "titleEn": "Leifeng Pagoda 2",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/leifeng-06.jpg",
+          "title": "雷峰塔 3",
+          "titleEn": "Leifeng Pagoda 3",
+          "heading": 0.5
+        }
+      ]
+    },
+    {
+      "id": "willows",
+      "name": "柳浪闻莺",
+      "nameEn": "Orioles Singing in the Willows",
+      "photos": [
+        {
+          "file": "panoramas/willows-01.jpg",
+          "title": "柳浪闻莺 1",
+          "titleEn": "Orioles Singing in the Willows 1",
+          "heading": 0.5
+        },
+        {
+          "file": "panoramas/willows-02.jpg",
+          "title": "柳浪闻莺 2",
+          "titleEn": "Orioles Singing in the Willows 2",
+          "heading": 0.5
+        }
+      ]
+    }
+  ]
+}

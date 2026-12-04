@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "project": "西湖沙盘",
+  "basemap": {
+    "image": "images/base-map.jpg",
+    "annotatedImage": "map-annotated.png",
+    "originalFileName": "西湖地图.jpeg",
+    "width": 608,
+    "height": 573,
+    "source": "",
+    "metersPerPixel": null,
+    "northDegreesClockwiseFromImageUp": null,
+    "scaleReference": null
+  },
+  "coordinates": {
+    "unit": "pixel",
+    "origin": "top-left",
+    "x": "right",
+    "y": "down",
+    "outline": "closed-polygon-without-repeated-last-point",
+    "footprint": "closed-polygon-without-repeated-last-point",
+    "centerline": "open-polyline"
+  },
+  "layers": [],
+  "features": [
+    {
+      "id": "poi-001",
+      "name": "建筑 1",
+      "type": "building",
+      "notes": "保留桥的曲度和高度",
+      "references": [
+        {
+          "image": "images/references/poi-001/01.jpg",
+          "view": "unknown",
+          "note": "",
+          "originalFileName": "断桥.jpeg"
+        }
+      ],
+      "footprint": [
+        [
+          399.08,
+          60.08
+        ],
+        [
+          416.4,
+          92.97
+        ],
+        [
+          444.75,
+          80.62
+        ],
+        [
+          423.81,
+          49.43
+        ]
+      ]
+    }
+  ]
+}

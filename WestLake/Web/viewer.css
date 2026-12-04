@@ -1,0 +1,45 @@
+:root { color-scheme: dark; font-family: -apple-system, "PingFang SC", sans-serif; color: #f3f7f5; background: #203537; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main {
+  height: 100dvh;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 52% 50%, #2a4949, #1a3438 58%, #10282c);
+}
+canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+header, footer { position: absolute; left: max(22px, env(safe-area-inset-left)); right: max(22px, env(safe-area-inset-right)); display: flex; align-items: center; justify-content: space-between; gap: 12px; pointer-events: none; }
+header { top: max(22px, env(safe-area-inset-top)); align-items: flex-start; }
+footer { bottom: max(18px, env(safe-area-inset-bottom)); }
+h1 { font-size: clamp(20px, 3vw, 34px); letter-spacing: .035em; margin: 3px 0 0; }
+.location, #hint { display: block; font-size: 13px; color: #cfddda; }
+button { cursor: pointer; pointer-events: auto; border: 1px solid #74918c; background: #223d3d; color: inherit; border-radius: 22px; font: inherit; font-weight: 600; padding: 10px 17px; min-height: 44px; }
+button:disabled { opacity: .55; cursor: default; }
+#enter:not(:disabled) { color: #173c36; background: #bce5d5; border-color: #bce5d5; }
+.status { padding: 10px 15px; border-radius: 14px; background: #162c2ee8; }
+.actions { display: flex; gap: 8px; flex-shrink: 0; }
+.header-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+#language-switch { white-space: nowrap; }
+@media (max-width: 520px) {
+  footer { align-items: flex-start; flex-direction: column; }
+  .header-actions { flex-direction: column; align-items: flex-end; }
+}
+#progress { font-size: 15px; }
+#hint { margin-top: 4px; }
+#notice { position: absolute; inset: auto 20px 95px; width: fit-content; max-width: calc(100% - 40px); margin: auto; padding: 12px 18px; border-radius: 14px; background: #162c2ef2; }
+#open-mr:not([hidden]) {
+  display: block; position: absolute; bottom: 145px; left: 50%; transform: translateX(-50%);
+  padding: 12px 18px; border-radius: 22px; background: #bce5d5; color: #173c36;
+  font-weight: 600; text-decoration: none; text-align: center;
+}
+.view-action {
+  pointer-events: auto;
+  white-space: nowrap;
+  padding: 11px 17px;
+  border-radius: 22px;
+  background: #15302c;
+  border: 1px solid #a2c7b7;
+  color: #edf9f4;
+  font-weight: 600;
+  text-decoration: none;
+}

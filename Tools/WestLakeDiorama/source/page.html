@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#16352e">
+  <title>西湖沙盘</title>
+  <link rel="icon" href="data:,">
+  <!-- INLINE_STYLES -->
+</head>
+<body>
+  <header class="topbar">
+    <h1>西湖沙盘</h1>
+    <div class="view-switch" aria-label="显示方式" role="group">
+      <button id="view-overview" type="button" aria-pressed="true">沙盘</button>
+      <button id="view-top" type="button" aria-pressed="false">俯视</button>
+      <button id="view-source" type="button" aria-pressed="false">原始底图</button>
+    </div>
+  </header>
+  <main class="workspace">
+    <section class="board" aria-label="西湖地图">
+      <div id="scene-stage" class="stage">
+        <canvas id="model" aria-label="可旋转的西湖三维沙盘"></canvas>
+        <div id="map-labels" class="map-labels"></div>
+        <button id="scene-marker" class="marker" type="button" aria-label="定位断桥" hidden>断桥</button>
+        <div class="stage-tools" aria-label="沙盘操作">
+          <button id="zoom-in" type="button" aria-label="放大">＋</button>
+          <button id="zoom-out" type="button" aria-label="缩小">−</button>
+          <button id="reset-view" type="button">复位</button>
+        </div>
+        <p id="stage-hint" class="stage-hint">拖动旋转 · 双指或滚轮缩放</p>
+      </div>
+      <div id="source-stage" class="source-stage" hidden>
+        <div id="source-map" class="source-map">
+          <img id="basemap" alt="资料包原始西湖底图">
+          <canvas id="source-outline" aria-label="断桥圈选范围"></canvas>
+          <button id="source-marker" class="marker source-marker" type="button" aria-label="定位底图中的断桥">断桥</button>
+        </div>
+      </div>
+      <p id="view-status" class="board-caption" role="status">从资料包底图构建的相对比例沙盘</p>
+    </section>
+    <aside class="feature" aria-labelledby="feature-name">
+      <div class="feature-heading">
+        <div>
+          <p class="feature-context">白堤东端</p>
+          <h2 id="feature-name">断桥</h2>
+        </div>
+        <button id="focus-bridge" class="action" type="button">定位景点</button>
+      </div>
+      <figure class="reference">
+        <button id="open-photo" type="button" aria-label="放大断桥实景照片">
+          <img id="bridge-photo" alt="从湖面一侧看到的断桥石拱和桥面">
+        </button>
+        <figcaption>资料包实景照片</figcaption>
+      </figure>
+      <p class="feature-text">断桥沿白堤衔接，桥面起伏和单孔石拱根据实景照片建模。点选沙盘中的断桥可查看近景。</p>
+      <details class="source-notes">
+        <summary>建模依据</summary>
+        <p>断桥两端取新版圈选范围与底图白堤中心线的交点。桥身采用相对尺度，拱高、桥面高差与地形起伏为示意估计。</p>
+      </details>
+    </aside>
+  </main>
+  <dialog id="photo-dialog" aria-label="断桥实景照片">
+    <div class="photo-bar">
+      <h2>断桥实景</h2>
+      <form method="dialog"><button type="submit">关闭</button></form>
+    </div>
+    <img id="photo-full" alt="断桥实景参考原图">
+  </dialog>
+  <!-- INLINE_SCRIPT -->
+</body>
+</html>

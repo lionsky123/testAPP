@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102425">
+  <title>玄武湖三维沙盘</title>
+  <!-- INLINE_STYLES -->
+</head>
+<body>
+  <header class="topbar">
+    <div class="title-group">
+      <div class="identity" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div><p id="location">江苏 · 南京</p><h1 id="heading">玄武湖</h1></div>
+    </div>
+    <nav class="views" id="view-controls" aria-label="地图视图">
+      <button type="button" data-view="scene" aria-pressed="true">三维沙盘</button>
+      <button type="button" data-view="top" aria-pressed="false">俯视</button>
+      <button type="button" data-view="map" aria-pressed="false">原始底图</button>
+    </nav>
+    <button id="language" class="language" type="button" lang="en">English</button>
+  </header>
+
+  <main class="workspace">
+    <section class="map-card" aria-labelledby="map-title">
+      <div class="map-heading">
+        <div><h2 id="map-title">玄武湖三维沙盘</h2><p id="map-subtitle">湖岸、五洲与古阅武台</p></div>
+        <div class="compass" id="compass" aria-hidden="true"><span>N</span><i></i></div>
+      </div>
+      <div class="stage" id="stage">
+        <canvas id="model" aria-label="可旋转和缩放的玄武湖三维模型"></canvas>
+        <div class="markers" id="markers"></div>
+        <img id="basemap" class="basemap" alt="资料包中的玄武湖导览底图" hidden>
+        <div id="zoom-controls" class="zoom-controls" aria-label="沙盘操作">
+          <button type="button" id="zoom-in" aria-label="放大">+</button>
+          <button type="button" id="zoom-out" aria-label="缩小">−</button>
+          <button type="button" id="reset" aria-label="复位视角">↺</button>
+        </div>
+        <p id="map-status" class="map-status" role="status"></p>
+      </div>
+      <div class="map-footer">
+        <p id="help">拖动旋转 · 滚轮或双指缩放 · 点选标注查看景点</p>
+        <p id="terrain-caption">Copernicus GLO-30 地表高程</p>
+      </div>
+    </section>
+
+    <aside class="inspector" aria-labelledby="site-name">
+      <div class="site-heading">
+        <p id="site-kind">南岸 · 亭台</p>
+        <h2 id="site-name">古阅武台</h2>
+      </div>
+      <button class="photo" id="open-photo" type="button" aria-label="放大古阅武台实景照片">
+        <img id="site-photo" alt="资料包中的古阅武台实景照片">
+        <span id="photo-tag">资料包实景照片</span>
+      </button>
+      <p id="site-description" class="site-description"></p>
+      <button type="button" class="focus" id="focus">在沙盘中定位</button>
+      <div class="landmarks">
+        <h3 id="list-title">景点与岛屿</h3>
+        <div id="site-list" class="site-list"></div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="sources">
+    <details>
+      <summary id="source-title">数据来源与比例说明</summary>
+      <p id="alignment"></p>
+      <p id="terrain-source"></p>
+      <p id="osm-source"></p>
+      <p id="park-source"></p>
+      <p class="attribution" lang="en">Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>
+    </details>
+  </footer>
+
+  <dialog id="photo-dialog" aria-labelledby="photo-title">
+    <form method="dialog" class="photo-dialog-head">
+      <h2 id="photo-title">古阅武台</h2>
+      <button type="submit" id="close-photo">关闭</button>
+    </form>
+    <img id="large-photo" alt="资料包中的古阅武台实景照片">
+  </dialog>
+  <noscript>此沙盘需要启用 JavaScript。 Enable JavaScript to open the diorama.</noscript>
+  <!-- INLINE_SCRIPT -->
+</body>
+</html>

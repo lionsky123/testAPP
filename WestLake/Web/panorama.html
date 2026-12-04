@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-text="panoramaLocation">西湖 · 360° 全景</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./viewer.css">
+</head>
+<body>
+  <main>
+    <canvas id="view" aria-label="可拖动环顾的西湖全景" data-label="panoramaCanvas"></canvas>
+    <header>
+      <div class="status"><span class="location" data-text="panoramaLocation">西湖 · 360° 全景</span>
+        <h1 id="site-name" data-text="westLake">西湖</h1></div>
+      <div class="header-actions">
+        <button id="language-switch" type="button" lang="en">English</button>
+        <a class="view-action" href="./index.html" data-text="exitPanorama" data-language-link>退出全景空间</a>
+      </div>
+    </header>
+    <footer>
+      <div id="progress" class="status" role="status" data-text="loadingPanorama">正在加载全景…</div>
+      <nav class="actions" aria-label="浏览全景图" data-label="browsePanoramas">
+        <button id="previous" type="button" data-text="previous" disabled>上一张</button>
+        <button id="next" type="button" data-text="next" disabled>下一张</button>
+      </nav>
+    </footer>
+  </main>
+  <script type="module" src="./panorama.js"></script>
+</body>
+</html>
